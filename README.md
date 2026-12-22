@@ -340,7 +340,7 @@ The project uses the following technologies and libraries:
 
 ---
 
-## 7. How to Run the Project (make serve)
+## 7. How to Run the Project 
 
 ### Current Execution Environment
 
